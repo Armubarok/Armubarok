@@ -13,7 +13,7 @@ Web Developer, Wordpress Developer, Tech Enthusiast, UI/UX Designer
 * 🌍  I'm based in Jakarta
 * 🖥️  See my portfolio at [ArMubarok](http://armubarok.my.id)
 * ✉️  You can contact me at [me@armubarok.my.id](mailto:me@armubarok.my.id)
-* 🚀  I'm currently working on [ILM Tours](http://ilmtours.sg) [Sahabat Muslim Charity](https://sahabatmuslimcharity.com/) [Sagala](https://eatsagala.id/Site/Home)
+* 🚀  I'm currently working on [ILM Tours](http://ilmtours.sg), [Sahabat Muslim Charity](https://sahabatmuslimcharity.com/), [Sagala](https://eatsagala.id/Site/Home).
 * 🧠  I'm currently learning Rust
 * 👥  I'm looking to collaborate on interesting project
 
